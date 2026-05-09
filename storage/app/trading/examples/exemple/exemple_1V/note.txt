@@ -1,0 +1,16 @@
+EXEMPLE VALIDE — Achat OB → dernier plus haut
+
+Setup : Order Block haussier après sweep des lows.
+
+Pourquoi c'est valide :
+- Liquidité haute identifiée (ligne bleue en haut du chart)
+- Sweep des lows (prise de liquidité côté bas) avant l'OB
+- Order Block haussier identifié (zone jaune/rose)
+- Achat dans l'OB → target = dernier plus haut visible
+
+Règles respectées :
+- Règle 1 : Liquidité prise avant entrée ✓
+- Règle 2/3 : OB valide après le sweep ✓
+- Règle 5 : Target clair vers liquidité opposée ✓
+
+Leçon : Setup achat classique avec sweep + OB + target sur liquidity haute.

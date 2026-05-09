@@ -1,0 +1,33 @@
+# Railway / Nixpacks build config pour Trading Conseilleria
+# https://nixpacks.com/docs/configuration/file
+
+[phases.setup]
+nixPkgs = ['php83', 'php83Packages.composer', 'nodejs_20', 'npm']
+nixLibs = ['php83Extensions.gd', 'php83Extensions.pdo', 'php83Extensions.pdo_pgsql', 'php83Extensions.curl', 'php83Extensions.zip', 'php83Extensions.intl', 'php83Extensions.bcmath']
+
+[phases.install]
+cmds = [
+    'composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader',
+    'npm ci',
+]
+
+[phases.build]
+cmds = [
+    'npm run build',
+    'php artisan storage:link || true',
+    'php artisan config:cache',
+    'php artisan route:cache',
+    'php artisan view:cache',
+    'php artisan event:cache',
+]
+
+[start]
+# Lance le serveur PHP + le worker queue en parallèle
+# Railway gère le port via $PORT
+cmd = "php artisan migrate --force && php artisan queue:work --daemon --tries=2 --timeout=300 & php -S 0.0.0.0:$PORT -t public public/index.php"
+
+[variables]
+APP_ENV = "production"
+APP_DEBUG = "false"
+LOG_CHANNEL = "errorlog"
+PHP_INI_SCAN_DIR = "/usr/local/etc/php/conf.d/:/app"

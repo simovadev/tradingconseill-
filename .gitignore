@@ -1,0 +1,52 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.local
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# DB locale SQLite (NE PAS push en prod)
+/database/database.sqlite
+/database/database.sqlite-journal
+
+# Storage user (screenshots de trade — ne pas push)
+/storage/app/trading/trades
+/storage/app/trading/sessions
+
+# MAIS on garde les exemples annotés (banque d'apprentissage)
+!/storage/app/trading/examples/
+!/storage/app/trading/examples/**
+
+# Logs
+/storage/logs/*.log
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+!/storage/framework/cache/.gitkeep
+!/storage/framework/sessions/.gitkeep
+!/storage/framework/views/.gitkeep
+!/storage/framework/testing/.gitkeep
+!/storage/logs/.gitkeep

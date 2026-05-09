@@ -1,0 +1,62 @@
+EXEMPLE INVALIDE + LE BON RAISONNEMENT — Erreur d'analyse top-down
+
+Type d'erreur : zoom prématuré sur M1 sans valider le bias H1.
+
+═══════════════════════════════════════════════════════════════
+LE PIÈGE (M1.png, M1 (2).png)
+═══════════════════════════════════════════════════════════════
+
+Ce qui s'est passé :
+- En M1, le setup paraissait parfait (OB valide, sweep, cassure de structure, corp qui valide)
+- L'utilisateur est entré sur le setup M1
+- MAIS en H1, il y avait un Order Block baissier + Breaker Block baissier
+  qui imposaient un bias OPPOSÉ
+- Le H1 a "absorbé" l'ordre M1 → SL touché
+
+Leçon : un setup M1 parfait dans le mauvais sens du H1 = piège systématique.
+
+═══════════════════════════════════════════════════════════════
+LE BON RAISONNEMENT (bon resonemnet.png)
+═══════════════════════════════════════════════════════════════
+
+Sur le H1 on voit clairement :
+- Order Block BAISSIER (zone rose 4754-4764)
+- Breaker Block BAISSIER (cassure de structure)
+- = bias H1 TRÈS clairement baissier
+
+Du coup le bon raisonnement était :
+- Dommage, pas de retour de zone propre en M1 (setup textbook impossible)
+- MAIS comme on a la confirmation H1 forte (OB + BB baissier alignés)
+  → on peut rentrer DÈS LA SORTIE DE ZONE H1
+- Pas besoin d'attendre un retour M1 parfait quand le H1 est aussi clair
+
+═══════════════════════════════════════════════════════════════
+RÈGLE 8 COMPLÈTE — Hiérarchie d'analyse top-down
+═══════════════════════════════════════════════════════════════
+
+1. Analyser H1 EN PREMIER pour définir le bias macro
+2. Si bias H1 contradictoire avec setup M1 → REJECT (cas du piège ci-dessus)
+3. Si bias H1 ALIGNÉ avec direction du trade :
+   a) Setup M1 propre (retour zone + validation 50% + corp) → entrée optimale
+   b) Pas de setup M1 propre MAIS confirmation H1 forte (OB + BB alignés)
+      → entrée acceptable dès la sortie de zone H1
+4. Si bias H1 incertain → attendre setup M1 textbook strict
+
+═══════════════════════════════════════════════════════════════
+LEÇON CRITIQUE POUR LES AGENTS IA
+═══════════════════════════════════════════════════════════════
+
+L'analyse top-down n'est pas binaire (parfait ou rejet).
+Elle est PONDÉRÉE par la force du contexte HTF :
+- H1 contradictoire → REJECT absolu
+- H1 fort (OB + BB) → on peut accepter un setup M1 imparfait
+- H1 incertain → on exige un setup M1 textbook strict
+
+Les agents doivent évaluer la FORCE du contexte H1 avant de juger un setup M1.
+
+Fichiers du dossier :
+- H1.png            : montre le bias macro baissier (OB + BB)
+- M15.png           : structure intermédiaire
+- M1.png            : le setup "piège" (visuel parfait dans mauvais sens)
+- M1 (2).png        : variante du setup M1
+- bon resonemnet.png : LE bon raisonnement avec annotations

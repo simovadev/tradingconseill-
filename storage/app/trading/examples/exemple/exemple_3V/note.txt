@@ -1,0 +1,21 @@
+EXEMPLE COMPARATIF — Le bon vs le mauvais setup côte à côte
+
+Ce dossier contient DEUX images pour comparer :
+
+valide.png — LE BON SETUP
+- Order Block ancien cassé → transformé en Breaker Block
+- Cassure de l'OB = switch vers BB
+- Attendre les 50% du BB
+- Prendre position avec RR2
+
+pas valide.png — LE PIÈGE
+- Visuellement très similaire
+- MAIS pas de prise de liquidité avant
+- Trade non valide même si l'OB paraît correct
+
+Règles illustrées :
+- Règle 1 : Liquidité OBLIGATOIRE (le piège viole cette règle)
+- Règle 2 : OB cassé = devient Breaker Block (le bon setup)
+- Règle 4 : Attendre les 50% pour entrer
+
+Leçon CRITIQUE : Cet exemple montre la différence quasi-invisible entre un Breaker Block tradable et un OB sans liquidité prise. Les agents doivent apprendre à distinguer ces deux configurations qui se ressemblent énormément.

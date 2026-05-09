@@ -1,0 +1,20 @@
+EXEMPLE VALIDE — Grande mèche = Order Block baissier
+
+Setup : Vente sur OB baissier identifié par une grande mèche verte.
+
+Pourquoi c'est valide :
+- Grande mèche verte vers le haut = Order Block BAISSIER
+- La mèche elle-même EST la prise de liquidité (sweep des highs)
+- Retournement confirmé après la mèche
+- Le prix re-rentre à l'intérieur de l'order block
+- Vente avec RR 4 à 5
+
+Règles respectées :
+- Règle 1 : Liquidité prise (la mèche EST le sweep) ✓
+- Règle 6 : Mèche = OB (règle critique illustrée ici) ✓
+- Règle 5 : RR élevé (4-5) ✓
+
+Leçon CRITIQUE : Une grande mèche EST l'order block.
+- Mèche vers le HAUT = OB BAISSIER (vente)
+- Mèche vers le BAS = OB HAUSSIER (achat)
+La mèche n'est pas juste un signal — c'est la zone de trade elle-même. Quand le prix retourne dans la zone de la mèche, c'est l'opportunité d'entrée.

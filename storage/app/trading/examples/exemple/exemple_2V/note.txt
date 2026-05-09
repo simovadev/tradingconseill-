@@ -1,0 +1,18 @@
+EXEMPLE VALIDE — OB validé + cassure haut + 2ème retour
+
+Setup : Order Block validé par cassure de structure (BOS) puis 2ème retour dans la zone.
+
+Pourquoi c'est valide :
+- Liquidité prise (ligne bleue identifiée comme "liquidité")
+- Order Block valide identifié
+- Cassure importante de structure vers le haut (BOS confirmé)
+- Le prix revient sur l'OB
+- Prise de position au 2ème retour dans la zone
+
+Règles respectées :
+- Règle 1 : Liquidité prise ✓
+- Règle 3 : BOS confirmé après le sweep ✓
+- Règle 4 : Entrée au 2ème retour (pas le premier touch) ✓
+
+Leçon : Le 2ème retour dans l'OB validé après un BOS = entrée optimale.
+La validation par cassure de structure est ce qui transforme une zone en OB tradable.

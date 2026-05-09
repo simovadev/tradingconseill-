@@ -1,0 +1,5 @@
+# Ignore tout sauf le dossier examples (banque d'apprentissage initiale)
+*
+!examples/
+!examples/**
+!.gitignore

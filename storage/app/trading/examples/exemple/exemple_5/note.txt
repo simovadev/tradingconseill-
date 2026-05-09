@@ -1,0 +1,20 @@
+EXEMPLE PÉDAGOGIQUE — Test de reconnaissance des 4 flèches
+
+Type : exercice de calibrage. Le chart contient 4 flèches qui pointent vers 4 entrées potentielles. Une seule est la bonne.
+
+Question : Laquelle des 4 flèches est le vrai setup ?
+
+Réponse : La 3ème flèche (bas milieu).
+
+Analyse de chaque flèche :
+- Flèche 1 (bas gauche) : ❌ pas de BOS confirmé avant l'entrée
+- Flèche 2 (haut milieu) : ❌ entrée en zone de résistance, pas d'OB validé
+- Flèche 3 (bas milieu) : ✅ sweep de liquidité + BOS haussier confirmé après → SETUP VALIDE
+- Flèche 4 (droite) : ❌ retour sur FVG/iFVG mais sans sweep propre
+
+Pourquoi la 3 est la bonne :
+- Grande mèche en bas = prise de liquidité claire
+- BOS confirmé vers le haut juste après le sweep
+- Setup long valide aligné avec la séquence : sweep → BOS → entrée
+
+Leçon : Cet exercice entraîne les agents à NE PAS valider tout setup qui ressemble visuellement à une opportunité. Chaque entrée potentielle doit être analysée avec les 8 règles. Sans la séquence "sweep → BOS → entrée dans le bon contexte", c'est un piège.

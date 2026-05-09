@@ -1,0 +1,26 @@
+EXEMPLE VALIDE — 2ème Order Block validation (LE setup parfait)
+
+Setup : XAUUSD M5. Validation par un 2ème Order Block qui valide la structure.
+
+Ce dossier contient DEUX images du même setup :
+- Capture 100432.png : vue normale avec annotations
+- Capture 100536.png : même setup avec zones SL/TP colorées (vert profit, rouge risque)
+
+Pourquoi c'est valide :
+- Liquidité identifiée (4704)
+- Premier Order Block valide
+- Validation par corp de bougie au-dessus de l'OB
+- 2ème Order Block apparaît et valide la structure
+- Prise de position au 2ème OB
+- TP atteint à 4720
+
+Règles respectées :
+- Règle 1 : Liquidité prise ✓
+- Règle 3 : Validation par corp de bougie (BOS) ✓
+- Règle 4 : 2ème retour / 2ème OB pour entrée ✓
+- Règle 5 : RR favorable visualisé par les zones colorées ✓
+
+Leçon CRITIQUE : C'est LE setup parfait à reproduire.
+Le concept du "2ème Order Block qui valide la structure" est ce qui distingue un trade probable d'un piège. On n'entre pas sur le premier OB — on attend que le marché valide le mouvement avec un 2ème OB dans le sens du trade. Cette double confirmation = haute probabilité de réussite.
+
+La 2ème image (avec zones) montre visuellement que le RR cible (zone verte) est largement supérieur au risque (zone rouge), confirmant la qualité du setup.
